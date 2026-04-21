@@ -5,7 +5,18 @@
 **True MindSense** was developed as a final-year undergraduate dissertation project (BSc Computing degree). It addresses the "Privacy Paradox" inherent in modern mental health apps by ensuring all sensitive journaling data is stored strictly on-device, while still providing state-of-the-art Natural Language Processing (NLP) insights.
 
 ---
+## 📱 App Preview
 
+<div style="display: flex; flex-wrap: wrap; gap: 15px; justify-content: flex-start;">
+  <img src="true_mindsense/images/HomeScreen.png" width="220" alt="Home Screen - Journal Feed">
+  <img src="true_mindsense/images/EntryScreen.png" width="220" alt="Entry Screen - AI Analysis">
+  <img src="true_mindsense/images/TrendsScreen.png" width="220" alt="Trends Screen - Mood Chart">
+  <img src="true_mindsense/images/SafetyService.png" width="220" alt="Proactive Safety Intervention">
+  <img src="true_mindsense/images/SettingsScreen.png" width="220" alt="Settings & Local Data Management">
+  <img src="true_mindsense/images/AboutScreen.png" width="220" alt="About & Privacy Policy">
+</div>
+
+---
 ## ✨ Key Features
 
 * 🔒 **Privacy-First Architecture:** Utilizes a local NoSQL database (Hive) to ensure sensitive user journal entries never leave the device. No cloud storage, no third parties tracking.
